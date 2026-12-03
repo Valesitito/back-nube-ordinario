@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 3000;
 // Endpoint 1: raíz - mensaje de bienvenida con info del servidor
 app.get('/', (req, res) => {
   res.json({
-    mensaje: 'Cambio de mensaje, escuchando musica.',
+    mensaje: 'Cambio de mensaje, Hola clase.',
     curso: 'Infraestructura y Cómputo en la Nube',
     hora_servidor: new Date().toISOString()
   });
